@@ -13,9 +13,12 @@ A toolkit for visualizations in materials informatics.
 [![PyPI](https://img.shields.io/pypi/v/pymatviz?logo=pypi&logoColor=white)](https://pypi.org/project/pymatviz)
 [![codecov](https://codecov.io/gh/janosh/pymatviz/graph/badge.svg?token=7BG2TZVOBH)](https://codecov.io/gh/janosh/pymatviz)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/pymatviz?logo=icloud&logoColor=white)](https://pypistats.org/packages/pymatviz)
-[![Zenodo](https://img.shields.io/badge/DOI-10.5281/zenodo.10456384-blue?logo=Zenodo&logoColor=white)](https://zenodo.org/records/10456384)
+[![Zenodo](https://img.shields.io/badge/DOI-10.5281/zenodo.7486825-blue?logo=Zenodo&logoColor=white)](https://zenodo.org/records/7486825)
 
 </h4>
+
+> [!IMPORTANT]
+> pymatviz is archived and no longer maintained. Its widgets live on in the [MatterViz Python package](https://github.com/janosh/matterviz/tree/main/extensions/python): `pip install matterviz`, then `import matterviz as mv`. See the [v0.11.0 release notes](https://github.com/janosh/matterviz/releases/tag/v0.11.0) for what's new and the [notebook guide](https://matterviz.janosh.dev/guides/notebooks) to get started. The last pymatviz release, [v0.18.0](https://pypi.org/project/pymatviz/0.18.0), stays installable from PyPI.
 
 [fig-icon]: assets/svg/fig-icon.svg "View example code"
 
